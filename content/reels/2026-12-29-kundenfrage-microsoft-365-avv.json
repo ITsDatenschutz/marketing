@@ -1,0 +1,23 @@
+{
+  "titel": "Kundenfrage – Brauchen wir für Microsoft 365 einen AVV?",
+  "format": "kundenfrage",
+  "quellen": [
+    "Art. 28 Abs. 1, Abs. 3 DSGVO (Verarbeitung im Auftrag nur auf Grundlage eines Vertrags)",
+    "Art. 4 Nr. 8 DSGVO (Auftragsverarbeiter)",
+    "Microsoft Products and Services Data Protection Addendum (DPA), abrufbar unter https://aka.ms/DPA, einbezogen über die Microsoft Product Terms / Privacy & Security Terms",
+    "LfD Niedersachsen, Handreichung zum Abschluss einer Auftragsverarbeitungsvereinbarung gem. Art. 28 Abs. 3 DSGVO mit Microsoft für den Einsatz von „Microsoft 365“, Stand 24.08.2023, S. 2 (Microsoft als Auftragsverarbeiter)",
+    "HBDI, Bericht zum Einsatz von Microsoft 365, 15.11.2025, Kap. E (datenschutzkonformer Betrieb möglich, wenn Kunden ihre eigenen Pflichten ergänzend erfüllen; geprüft DPA Fassung 01.09.2025)",
+    "DSK, Festlegung vom 24.11.2022 zu Microsoft 365 (kritischere Einschätzung zum DPA-Stand 2022)"
+  ],
+  "cover": {"kategorie": "Kundenfrage", "titel": "AVV für\nMicrosoft 365?", "akzent": "Die kurze Antwort."},
+  "szenen": [
+    { "typ": "hook", "dauer": 2.5, "frage": "Kundenfrage der Woche:", "stempel": "„AVV für\nMicrosoft 365?“", "nachsatz": "Gut für den Jahresstart." },
+    { "typ": "statement", "dauer": 1.5, "text": "Ja – und\nden gibt's\nschon.", "farbe": "gruen" },
+    { "typ": "karten", "dauer": 6, "titel": "So geht's", "titelAkzent": "in drei Schritten:", "karten": [
+      { "frage": "Warum AVV?", "antwort": "Microsoft verarbeitet Daten in Ihrem Auftrag." },
+      { "frage": "Woher?", "antwort": "Microsoft stellt ihn als DPA: laden und ablegen." },
+      { "frage": "Und dann?", "antwort": "Einstellungen prüfen: Konten, Freigaben, Telemetrie." }
+    ] },
+    { "typ": "ende", "dauer": 3 }
+  ]
+}

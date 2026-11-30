@@ -1,0 +1,22 @@
+{
+  "titel": "Mythos #5 – WhatsApp im Betrieb: Die Gruppe hat doch zugestimmt",
+  "format": "mythos",
+  "quellen": [
+    "Art. 6 Abs. 1 DSGVO (Rechtsgrundlage erforderlich, auch für die Übermittlung von Kontaktdaten an WhatsApp)",
+    "Art. 7 DSGVO (Einwilligung muss von der betroffenen Person selbst stammen und nachweisbar sein)",
+    "LfD Niedersachsen, Merkblatt für die Nutzung von „WhatsApp“ in Unternehmen, Stand Juli 2018: „Die Übermittlung von Kontaktdaten aus dem Adressbuch an WhatsApp ist regelmäßig unzulässig.“; Einwilligung aller Kontakte „zwar denkbar, wird aber regelmäßig praktisch nicht durchführbar sein“; datenschutzkonforme Nutzung „nur bei dauerhafter Deaktivierung des Zugriffs auf die Kontakte“",
+    "WhatsApp-Datenschutzrichtlinie (Kontakt-Upload-Funktion: Telefonnummern aus dem Adressbuch, auch von Nicht-Nutzern)"
+  ],
+  "cover": {"kategorie": "Mythos #5", "titel": "„Die Gruppe\nhat doch\nzugestimmt.“", "akzent": "WhatsApp im Betrieb"},
+  "szenen": [
+    { "typ": "hook", "dauer": 2.5, "frage": "Datenschutz-Mythos Nr. 5:", "stempel": "„Die Gruppe\nhat doch\nzugestimmt.“", "nachsatz": "WhatsApp im Betrieb" },
+    { "typ": "statement", "dauer": 1.5, "text": "Leider\nfalsch.", "farbe": "rot" },
+    { "typ": "karten", "dauer": 6, "titel": "Was wirklich gilt:", "karten": [
+      { "frage": "Das Problem?", "antwort": "WhatsApp liest das Adressbuch – auch Nicht-Nutzer." },
+      { "frage": "Reicht die Gruppe?", "antwort": "Meist nicht: Ihre übrigen Kontakte fragt keiner." },
+      { "frage": "So geht's:", "antwort": "Kontaktzugriff aus – oder ein Business-Messenger." }
+    ] },
+    { "typ": "statement", "dauer": 1.5, "text": "Einmal richtig\neinstellen.", "farbe": "gruen" },
+    { "typ": "ende", "dauer": 3 }
+  ]
+}

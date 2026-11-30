@@ -5,11 +5,11 @@ Hier einfach Stichpunkte ergänzen – der Wochenlauf bedient sich daraus.
 
 ## Kundenfragen
 - Dürfen wir Fotos vom Sommerfest auf Facebook posten?
-- Brauchen wir für Microsoft 365 einen AVV?
+- Brauchen wir für Microsoft 365 einen AVV? → Entwurf für 29.12.
 - Was müssen wir tun, wenn ein Laptop gestohlen wird? → Entwurf für 22.12.
 
 ## Mythen
-- „Für WhatsApp im Betrieb reicht die Einwilligung im Gruppenchat.“
+- „Für WhatsApp im Betrieb reicht die Einwilligung im Gruppenchat.“ → Entwurf für 25.12.
 - „Datenschutz gilt nicht für Vereine.“ → Entwurf für 01.12.
 - „Bei einer Datenpanne haben wir eine Woche Zeit.“ (Fakt: 72 Stunden, Art. 33 DSGVO) → Entwurf für 20.11.
 - „Cookie-Banner braucht nur, wer Google Analytics nutzt.“ → Entwurf für 15.12.
