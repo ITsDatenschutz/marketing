@@ -6,6 +6,7 @@ Ziel: Bis Montagmorgen liegen **freigabefertige Reel-Entwürfe** für die kommen
 - Lies `CLAUDE.md`, `content/redaktionsplan.md` und `content/themen-backlog.md`.
 - Gibt es freigegebene Reels aus der Vorwoche, die noch nicht `geplant` sind? Dann erinnere den Nutzer am Ende daran.
 - Welches Format lief zuletzt? Wähle Formate, die nicht direkt wiederholen (Dienstag und Freitag zählen als zwei Termine).
+- **Schwerpunkte (CLAUDE.md):** Dienstag = `it-sicherheit`. Freitag rotiert, etwa jeder zweite Freitag = `gewinn`. Bereits freigegebene oder geplante Reels werden dafür nicht umgebaut.
 
 ## 2. Themen finden (max. 20 Minuten Recherche)
 Quellen, jeweils nur Neues seit dem letzten Lauf:
@@ -17,7 +18,7 @@ Quellen, jeweils nur Neues seit dem letzten Lauf:
 - `content/themen-backlog.md` (dort notiert der Nutzer Kundenfragen und Ideen)
 - Blogs großer Datenschutz-Anbieter und Fachportale als Themenradar: dr-datenschutz.de, datenschutzticker.de, 2b-advice.com, activemind.de, heydata.eu. Nur als Anregung: Jede Aussage prüfst du an der Primärquelle (Norm, Beschluss, Urteil), nicht am Blog. Inhalte nie übernehmen, nur das Thema.
 
-Auswahlkriterien: Betrifft es kleine und mittlere Betriebe, Vereine oder Gemeinden? Lässt es sich in 15 Sekunden **positiv** lösen („so geht's“)? Wenn nicht, ist es kein Reel.
+Auswahlkriterien: Betrifft es kleine und mittlere Betriebe, Vereine oder Gemeinden? Lässt es sich in 15 Sekunden **positiv** lösen („so geht's“)? Wird klar, was der Betrieb davon hat (Vertrauen, Tempo, Ordnung, weniger Ausfall)? Wenn nicht, ist es kein Reel.
 
 ## 3. Entwürfe bauen
 **Menge:** Veröffentlicht wird dienstags und freitags. Zähle im Redaktionsplan die Entwürfe und freigegebenen Reels für kommende Termine. Sind es **6 oder mehr** (drei Wochen), baust du **2** neue Entwürfe, sonst so viele, dass wieder 6 Termine abgedeckt sind (höchstens 4 pro Lauf). Jeder neue Entwurf bekommt den nächsten freien Dienstag oder Freitag als Datum. Formate: nie zwei gleiche hintereinander, innerhalb einer Woche nie dasselbe.

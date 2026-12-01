@@ -5,6 +5,10 @@ Zielgruppe: Geschäftsführer, Praxis- und Hotelinhaber, Vereinsvorstände, Geme
 
 **Botschaft:** Datenschutz, der hilft statt verhindert. Unkompliziert, nahbar, kompetent.
 
+**Schwerpunkte (Vorgabe des Nutzers, 01.12.2026):**
+- **Mehr IT-Sicherheit:** jeden **Dienstag** ein `it-sicherheit`-Reel. Der Freitag rotiert über die anderen Formate. So kommt IT-Sicherheit einmal pro Woche und nie zweimal hintereinander.
+- **Datenschutz als Gewinn für das Unternehmen:** Jedes Reel nennt mindestens einen konkreten Vorteil für den Betrieb, nicht nur die Pflicht. Beispiele: Kunden vertrauen eher, Projekte gehen schneller live, weniger Chaos im Notfall, Ordnung in den Daten, Fragebögen von Großkunden schnell beantwortet. Etwa jedes zweite Freitags-Reel ist ein `gewinn`-Reel. Grenzen: keine Versprechen nach Regel 3, keine Zahlen ohne Quelle (Regel 2). Der Vorteil wird gezeigt, nicht garantiert.
+
 ## Feste Regeln – nicht verhandelbar
 
 1. **Nichts geht ohne Freigabe raus.** Du erstellst Entwürfe, die Freigabe kommt vom Menschen. Erst nach ausdrücklicher Freigabe eines bestimmten Reels planst du es in Metricool ein (Ablauf: `prompts/wochenlauf.md`, Schritt 6). Du veröffentlichst nie sofort, sondern immer zu einem Termin in der Zukunft, und schaltest keine Anzeige aktiv. Du änderst oder löschst keine Posts in Metricool, die nicht aus diesem Ablauf stammen.
@@ -23,6 +27,7 @@ Zielgruppe: Geschäftsführer, Praxis- und Hotelinhaber, Vereinsvorstände, Geme
 | `aktuell` | hook (News als Frage) → karten (Was heißt das für Sie?) → statement → ende | – |
 | `it-sicherheit` | hook → liste(nein: typische Fehler) → karten (so geht's) → ende | – |
 | `kundenfrage` | hook („Kundenfrage der Woche:“) → statement → karten → ende | – |
+| `gewinn` | hook (Frage: „Was bringt mir das?“) → liste(ja: was der Betrieb davon hat) → karten (so holen Sie es raus) → statement(lime) → ende | – |
 | `vorstellung` | statement(lime) → liste(ja) → karten → statement → ende | `content/reels/2026-10-23-vorstellung.json` (nur gelegentlich, z. B. alle 2–3 Monate für neue Follower) |
 
 **Länge:** ergibt sich automatisch aus der Textmenge (Lesezeit, `reels/src/types.ts` → `LESETEMPO`), meist 20–24 Sekunden. Das Feld `dauer` ist nur ein Mindestwert. Mehr Text heißt längeres Reel, deshalb lieber kürzen. **Text:** pro Zeile höchstens etwa 16 Zeichen in Stempel und Statements, Kartenfragen höchstens 18 Zeichen, Antworten höchstens 60 Zeichen. Das Schema steht in `reels/src/types.ts`.

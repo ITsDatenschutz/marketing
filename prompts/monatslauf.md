@@ -10,6 +10,7 @@ Ziel: **eine** pausierte, freigabefertige Kampagne pro Monat, aufgebaut auf dem 
 - 3 Hook-Varianten des Gewinner-Reels als eigene JSON-Dateien. Alles bleibt gleich, nur die Hook-Szene ändert sich. So testen wir, welcher Einstieg trägt.
 - `anzeigen.md` mit:
   - **Meta (Facebook/Instagram):** Primärtext ≤ 125 Zeichen, Überschrift ≤ 40 Zeichen, CTA „Mehr dazu“
+  - Texte stellen den Gewinn für den Betrieb in den Vordergrund (siehe CLAUDE.md, Schwerpunkte), ohne Versprechen nach Regel 3
   - **LinkedIn:** Einleitungstext ≤ 150 Zeichen, Überschrift ≤ 70 Zeichen
   - **Ziel-URL** mit UTM: `https://www.its-datenschutz.de/?utm_source=<meta|linkedin>&utm_medium=paid&utm_campaign=<JJJJ-MM-kurztitel>#kontakt`
   - **Zielgruppe:** Oberfranken (Bayreuth, Bamberg, Hof, Kulmbach, Wunsiedel, Coburg, Forchheim, Kronach, Lichtenfels) plus Radius; LinkedIn nach Position (Geschäftsführung, Inhaber, Vorstand) und Unternehmensgröße 1–200

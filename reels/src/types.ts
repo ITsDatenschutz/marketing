@@ -49,7 +49,7 @@ export type CoverData = {
 
 export type ReelData = {
   titel: string; // intern
-  format: 'nein-vs-ja' | 'mythos' | 'aktuell' | 'it-sicherheit' | 'kundenfrage' | 'vorstellung';
+  format: 'nein-vs-ja' | 'mythos' | 'aktuell' | 'it-sicherheit' | 'kundenfrage' | 'vorstellung' | 'gewinn';
   cover?: CoverData; // Vorschaubild (Cover) für Feed und Profilraster
   szenen: Scene[];
 };

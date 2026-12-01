@@ -18,6 +18,27 @@ Hier einfach Stichpunkte ergänzen – der Wochenlauf bedient sich daraus.
 - Phishing-Mail erkennen in 3 Sekunden
 - Passwort-Manager statt Zettel → Entwurf für 18.12.
 - Zwei-Faktor-Anmeldung: 5 Minuten, die Ärger sparen → Entwurf für 08.12.
+- Backup: Wann haben Sie zuletzt eine Wiederherstellung getestet? (BSI CON.3)
+- Fake-Rechnung / „Chef“ will dringend Überweisung (CEO-Fraud) – Rückruf über bekannte Nummer
+- „Microsoft-Support“ ruft an und will Fernwartung
+- QR-Code auf Brief oder Plakat führt zur Fake-Seite (Quishing)
+- Gefundener USB-Stick: nicht einstecken
+- Updates automatisch statt „später erinnern“
+- Gäste-WLAN vom Firmennetz trennen
+- Bildschirm sperren beim Aufstehen (Windows + L)
+- Stimme am Telefon klingt echt? KI-Stimmklon und Rückfrage-Codewort
+- Diensthandy weg: Verschlüsselung und Fernlöschen vorher einrichten
+
+## Datenschutz als Gewinn (Format `gewinn`, Vorgabe 01.12.2026)
+Vorteil zeigen, nicht versprechen (CLAUDE.md Regel 3). Keine Zahlen ohne Quelle.
+- Großkunde schickt Datenschutz-/IT-Fragebogen: Wer Ordnung hat, antwortet in einem Tag statt in drei Wochen
+- Neues Tool früh mit dem DSB prüfen → geht schneller live, als wenn man hinterher umbaut
+- Löschkonzept = weniger Datenmüll, man findet schneller, was man braucht
+- Verarbeitungsverzeichnis als Landkarte: Wer macht was mit welchen Daten, auch wenn jemand im Urlaub ist
+- Saubere Datenschutzhinweise schaffen Vertrauen bei Kunden, Patienten, Gästen und Mitgliedern
+- Bewerbungsprozess sauber → professioneller Eindruck bei Bewerbern
+- Notfallplan geübt → Betrieb läuft nach einem Vorfall schneller weiter
+- Geschulte Mitarbeiter erkennen Phishing eher (Brücke zu IT-Sicherheit)
 
 ## Lokal / Oberfranken
 - Gemeinden: Was der Datenschutz bei Bürgeranfragen verlangt

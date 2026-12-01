@@ -19,6 +19,7 @@ const formatFarbe: Record<ReelData['format'], string> = {
   kundenfrage: F.gruen,
   aktuell: F.lime,
   vorstellung: F.gruen,
+  gewinn: F.lime,
 };
 
 const fit = (text: string, max: number, breite: number) => {
