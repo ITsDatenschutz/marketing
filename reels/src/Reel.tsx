@@ -276,25 +276,8 @@ const Ende: React.FC<{ s: EndScene }> = ({ s }) => {
         <Img src={staticFile(brand.logo)} style={{ width: 560, display: 'block' }} />
         <div style={{ ...BODY, fontWeight: 700, fontSize: 36, color: F.leise, marginTop: 24 }}>{brand.unterzeile}</div>
       </div>
-      <div
-        style={{
-          marginTop: 60,
-          alignSelf: 'flex-start',
-          background: F.lime,
-          color: F.bg,
-          ...BODY,
-          fontWeight: 800,
-          fontSize: 44,
-          padding: '28px 46px',
-          borderRadius: 60,
-          opacity: c,
-          transform: `scale(${interpolate(c, [0, 1], [0.6, 1]) * pulse})`,
-          transformOrigin: 'left center',
-        }}
-      >
-        {brand.cta} →
-      </div>
-      <div style={{ marginTop: 26, ...BODY, fontWeight: 700, fontSize: 46, color: F.text, opacity: c }}>{brand.url}</div>
+      <div style={{ marginTop: 64, ...BODY, fontWeight: 700, fontSize: 40, color: F.leise, opacity: c, transform: `translateY(${(1 - c) * 20}px)` }}>{brand.cta}</div>
+      <div style={{ marginTop: 14, ...HEAD, fontSize: 66, color: F.lime, opacity: c, transform: `scale(${interpolate(c, [0, 1], [0.8, 1]) * pulse})`, transformOrigin: 'left center' }}>{brand.url}</div>
     </Safe>
   );
 };

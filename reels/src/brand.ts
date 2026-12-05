@@ -6,7 +6,8 @@ export const brand = {
   unterzeile: 'Ihr externer Datenschutzbeauftragter',
   claim: 'Datenschutz ist',
   claimAkzent: 'Partnerschaft.',
-  cta: 'Jetzt Kontakt aufnehmen',
+  // Kein Knopf-Look und kein Pfeil: Links im Video sind nicht klickbar (IG/FB/LinkedIn).
+  cta: 'Fragen? Wir sind für Sie da:',
   url: 'its-datenschutz.de',
   schrift: 'Montserrat, sans-serif',
   farben: {
