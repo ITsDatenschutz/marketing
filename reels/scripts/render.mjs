@@ -3,7 +3,7 @@
 // Ergebnis: out/<dateiname>.mp4 + out/<dateiname>-cover.jpg (Vorschaubild, immer)
 //           (mit --stills zusätzlich ein Bild pro Szene als PNG; --nur-cover rendert nur das Vorschaubild)
 import { execFileSync } from 'node:child_process';
-import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
+import { readFileSync, mkdirSync, writeFileSync, existsSync, renameSync } from 'node:fs';
 import { basename, resolve } from 'node:path';
 
 const [, , file, ...flags] = process.argv;
@@ -51,4 +51,31 @@ if (flags.includes('--stills')) {
 }
 if (!flags.includes('--nur-stills')) run(['render', 'src/index.ts', 'Reel', `out/${name}.mp4`, '--codec=h264', '--crf=18', `--props=${propsFile}`]);
 const gesamt = data.szenen.reduce((n, s) => n + dauerVon(s), 0);
+
+// ---------- Musik ----------
+// Legt public/musik/musik.json als Untermalung unter das Video. Der Track wird taktgenau verlängert
+// (ein Schnitt auf einer Taktgrenze), damit sein Schluss-Hit auf der Endkarte landet. --ohne-musik schaltet ab.
+const musikCfg = 'public/musik/musik.json';
+if (!flags.includes('--nur-stills') && !flags.includes('--ohne-musik') && existsSync(musikCfg)) {
+  const m = JSON.parse(readFileSync(musikCfg, 'utf8'));
+  const L = data.szenen.reduce((n, s) => n + Math.round(dauerVon(s) * 30), 0) / 30;
+  let best = null;
+  for (let k = 0; k <= 6; k++) {
+    const voll = m.laenge + k * m.takt;
+    const trim = Math.min(Math.max(voll - (L - m.minNachlauf), 0), m.ersterSchlag);
+    const nachlauf = L - (voll - trim);
+    if (nachlauf >= m.minNachlauf - 1e-6 && (!best || nachlauf < best.nachlauf)) best = { k, trim, nachlauf };
+  }
+  const b0 = m.ersterSchlag + m.schnittTakt * m.takt;
+  const aEnde = b0 + best.k * m.takt;
+  const filter = best.k === 0
+    ? `[1:a]atrim=${best.trim},asetpts=PTS-STARTPTS,volume=${m.lautstaerke},apad,atrim=0:${L}[m]`
+    : `[1:a]atrim=${best.trim}:${aEnde},asetpts=PTS-STARTPTS[a];[1:a]atrim=${b0},asetpts=PTS-STARTPTS[b];` +
+      `[a][b]acrossfade=d=0.03,volume=${m.lautstaerke},apad,atrim=0:${L}[m]`;
+  const roh = `out/${name}.ohne-musik.mp4`;
+  renameSync(`out/${name}.mp4`, roh);
+  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', roh, '-i', m.datei, '-filter_complex', filter,
+    '-map', '0:v', '-map', '[m]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', `out/${name}.mp4`], { stdio: 'inherit' });
+  console.log(`Musik: ${m.titel} – ${best.k} Takt(e) verlängert, Schluss-Hit ca. ${(L - best.nachlauf - 0.8).toFixed(1)} s, Video ${L.toFixed(2)} s`);
+}
 console.log(`\nFertig: out/${name}${flags.includes('--nur-stills') ? ' (nur Szenenbilder)' : '.mp4'} – Länge ${gesamt.toFixed(1)} s`);
