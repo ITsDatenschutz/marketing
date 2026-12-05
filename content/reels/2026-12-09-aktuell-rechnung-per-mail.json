@@ -1,0 +1,20 @@
+{
+  "titel": "Aktuell – LG Frankenthal: Rechnung per Mail, TLS reicht nicht",
+  "format": "aktuell",
+  "quellen": [
+    "LG Frankenthal (Pfalz), Urt. v. 03.11.2026 – 3 O 11/26 (nicht rechtskräftig; Berufung zum OLG Zweibrücken möglich), Pressemitteilung „Entscheidung des Monats November 2026“ v. 25.11.2026: Rechnung „lediglich transportverschlüsselt (TLS), nicht aber Ende-zu-Ende-verschlüsselt“; „Gerade bei Rechnungen über fünfstellige Beträge per E-Mail sei eine Ende-zu-Ende-Verschlüsselung erforderlich.“; kein Mitverschulden des Kunden",
+    "OLG Schleswig, Urt. v. 18.12.2024 – 12 U 9/24 (gleiche Linie: Schadensersatz nach Art. 82 DSGVO wegen manipulierter, nur transportverschlüsselter Rechnungs-Mail)",
+    "Art. 32 Abs. 1 DSGVO (angemessene Sicherheit, u. a. Verschlüsselung), Art. 82 DSGVO (Schadensersatz)"
+  ],
+  "cover": {"kategorie": "Aktuell", "titel": "Rechnung\nper Mail?", "akzent": "Neues Urteil."},
+  "szenen": [
+    { "typ": "hook", "dauer": 2.5, "frage": "Neues Urteil:", "stempel": "„Rechnung\nper Mail –\nreicht das?“", "nachsatz": "LG Frankenthal, nicht rechtskräftig" },
+    { "typ": "karten", "dauer": 6, "titel": "Was heißt das", "titelAkzent": "für Sie?", "karten": [
+      { "frage": "Was passierte?", "antwort": "Mail abgefangen, Bankdaten gefälscht." },
+      { "frage": "Wer haftet?", "antwort": "Hier der Absender: TLS allein reichte nicht." },
+      { "frage": "Was tun?", "antwort": "Große Beträge: Ende-zu-Ende oder per Portal." }
+    ] },
+    { "typ": "statement", "dauer": 1.5, "text": "Wir helfen\nbeim\nUmstellen.", "farbe": "gruen" },
+    { "typ": "ende", "dauer": 3 }
+  ]
+}
