@@ -18,7 +18,7 @@ Hier einfach Stichpunkte ergänzen – der Wochenlauf bedient sich daraus.
 - Phishing-Mail erkennen in 3 Sekunden
 - Passwort-Manager statt Zettel → Entwurf für 18.12.
 - Zwei-Faktor-Anmeldung: 5 Minuten, die Ärger sparen → Entwurf für 08.12.
-- Backup: Wann haben Sie zuletzt eine Wiederherstellung getestet? (BSI CON.3)
+- Backup: Wann haben Sie zuletzt eine Wiederherstellung getestet? (BSI CON.3) → Entwurf für 05.01.
 - Fake-Rechnung / „Chef“ will dringend Überweisung (CEO-Fraud) – Rückruf über bekannte Nummer
 - „Microsoft-Support“ ruft an und will Fernwartung
 - QR-Code auf Brief oder Plakat führt zur Fake-Seite (Quishing)
@@ -31,7 +31,7 @@ Hier einfach Stichpunkte ergänzen – der Wochenlauf bedient sich daraus.
 
 ## Datenschutz als Gewinn (Format `gewinn`, Vorgabe 01.12.2026)
 Vorteil zeigen, nicht versprechen (CLAUDE.md Regel 3). Keine Zahlen ohne Quelle.
-- Großkunde schickt Datenschutz-/IT-Fragebogen: Wer Ordnung hat, antwortet in einem Tag statt in drei Wochen
+- Großkunde schickt Datenschutz-/IT-Fragebogen: Wer Ordnung hat, antwortet in einem Tag statt in drei Wochen → Entwurf für 01.01. (ohne Zahlen)
 - Neues Tool früh mit dem DSB prüfen → geht schneller live, als wenn man hinterher umbaut
 - Löschkonzept = weniger Datenmüll, man findet schneller, was man braucht
 - Verarbeitungsverzeichnis als Landkarte: Wer macht was mit welchen Daten, auch wenn jemand im Urlaub ist

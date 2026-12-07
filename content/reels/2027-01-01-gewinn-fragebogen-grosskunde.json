@@ -1,0 +1,63 @@
+{
+  "titel": "Gewinn – Fragebogen vom Großkunden: Ordnung zahlt sich aus",
+  "format": "gewinn",
+  "quellen": [
+    "Art. 28 Abs. 1 DSGVO (Verantwortliche arbeiten nur mit Auftragsverarbeitern, die hinreichende Garantien für geeignete technische und organisatorische Maßnahmen bieten – deshalb prüfen Auftraggeber ihre Dienstleister)",
+    "Art. 30 DSGVO (Verzeichnis von Verarbeitungstätigkeiten), Art. 32 DSGVO (technische und organisatorische Maßnahmen), Art. 28 Abs. 3 DSGVO (Vertrag zur Auftragsverarbeitung) – die Unterlagen, die in Fragebögen typischerweise abgefragt werden"
+  ],
+  "cover": {
+    "kategorie": "Was bringt's?",
+    "titel": "Fragebogen\nvom Großkunden?",
+    "akzent": "Ordnung überzeugt."
+  },
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.5,
+      "frage": "Was bringt mir das?",
+      "stempel": "Fragebogen\nvom Großkunden?",
+      "nachsatz": "Dann zahlt sich Ordnung aus."
+    },
+    {
+      "typ": "liste",
+      "dauer": 3,
+      "art": "ja",
+      "punkte": [
+        "Zügig antworten.",
+        "Profi-Eindruck.",
+        "Im Rennen bleiben."
+      ],
+      "fazit": "Die Unterlagen sind schon da."
+    },
+    {
+      "typ": "karten",
+      "dauer": 6,
+      "titel": "So holen Sie",
+      "titelAkzent": "es raus:",
+      "karten": [
+        {
+          "frage": "Warum fragen die?",
+          "antwort": "Dienstleister müssen Garantien bieten."
+        },
+        {
+          "frage": "Was vorbereiten?",
+          "antwort": "Verzeichnis, Maßnahmen, AV‑Vertrag parat."
+        },
+        {
+          "frage": "Wer hilft?",
+          "antwort": "Wir helfen – einmal sauber, dann Routine."
+        }
+      ]
+    },
+    {
+      "typ": "statement",
+      "dauer": 1.5,
+      "text": "Ordnung\nüberzeugt.",
+      "farbe": "lime"
+    },
+    {
+      "typ": "ende",
+      "dauer": 3
+    }
+  ]
+}

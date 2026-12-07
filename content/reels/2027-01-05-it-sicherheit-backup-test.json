@@ -1,0 +1,59 @@
+{
+  "titel": "IT-Sicherheit – Backup: Wann haben Sie zuletzt etwas zurückgeholt?",
+  "format": "it-sicherheit",
+  "quellen": [
+    "BSI IT-Grundschutz-Kompendium Edition 2023, CON.3.A15 Regelmäßiges Testen der Datensicherungen: „Es MUSS regelmäßig getestet werden, ob die Datensicherungen wie gewünscht funktionieren, vor allem, ob gesicherte Daten einwandfrei und in angemessener Zeit zurückgespielt werden können.“",
+    "BSI CON.3.A12 (Speichermedien räumlich getrennt von den gesicherten IT-Systemen aufbewahren) und CON.3.A14 (Datensicherungen vor Überschreiben schützen, Speichermedien nur für autorisierte Sicherungen verbinden); CON.3 Gefährdung 2.10 Ransomware (verschlüsselt auch erreichbare Netzlaufwerke und ungeschützte Sicherungen)",
+    "BSI CON.3 Gefährdung „Information zur Wiederherstellung nur digital“ (geht bei Großschäden wie Ransomware mit verloren)",
+    "Art. 32 Abs. 1 lit. c und d DSGVO (Fähigkeit zur raschen Wiederherstellung; regelmäßige Überprüfung der Wirksamkeit der Maßnahmen) – nur in Quellen/Caption, nicht im Reel"
+  ],
+  "cover": {
+    "kategorie": "IT-Sicherheit",
+    "titel": "Backup\ngetestet?",
+    "akzent": "Bevor es ernst wird."
+  },
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.5,
+      "frage": "IT-Check fürs neue Jahr:",
+      "stempel": "„Backup\nläuft doch.“",
+      "nachsatz": "Klappt das Zurückholen?"
+    },
+    {
+      "typ": "liste",
+      "dauer": 3,
+      "art": "nein",
+      "punkte": [
+        "Nie getestet.",
+        "Dauernd verbunden.",
+        "Nur an einem Ort."
+      ],
+      "fazit": "…und im Ernstfall fehlt die Kopie."
+    },
+    {
+      "typ": "karten",
+      "dauer": 6,
+      "titel": "So geht's",
+      "titelAkzent": "in 3 Schritten:",
+      "karten": [
+        {
+          "frage": "Wie testen?",
+          "antwort": "Jedes Quartal eine Datei zurückholen."
+        },
+        {
+          "frage": "Wo lagern?",
+          "antwort": "Eine Kopie getrennt vom Netz, außer Haus."
+        },
+        {
+          "frage": "Wer weiß, wie?",
+          "antwort": "Ablauf auf Papier: schneller weiterarbeiten."
+        }
+      ]
+    },
+    {
+      "typ": "ende",
+      "dauer": 3
+    }
+  ]
+}
