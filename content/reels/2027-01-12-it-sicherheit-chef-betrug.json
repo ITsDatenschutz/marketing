@@ -1,0 +1,58 @@
+{
+  "titel": "IT-Sicherheit – Falscher Chef will dringend Geld (CEO-Fraud)",
+  "format": "it-sicherheit",
+  "quellen": [
+    "IHK für Oberfranken Bayreuth, IT-Security-Tipp 1 „CEO-Fraud“: Täter betonen Dringlichkeit und verpflichten zur Verschwiegenheit; „Verifizieren Sie die Zahlungsaufforderung über Rückruf beziehungsweise schriftliche Rückfrage beim Auftraggeber.“; Mitarbeiter sensibilisieren",
+    "Polizei Berlin, Prävention „Geschäftsführer-Schwindel (CEO-Fraud)“: Rückruf bzw. schriftliche Rückfrage, Absenderadresse prüfen, klare Abwesenheitsregelungen und interne Kontrollmechanismen, bei ungewöhnlichen Zahlungsanweisungen Geschäftsleitung kontaktieren",
+    "Keine Rechtsaussage im Reel"
+  ],
+  "cover": {
+    "kategorie": "IT-Sicherheit",
+    "titel": "Der Chef\nwill Geld?",
+    "akzent": "Erst zurückrufen."
+  },
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.5,
+      "frage": "Mail vom Chef:",
+      "stempel": "„Dringend\nüberweisen!“",
+      "nachsatz": "Schreibt das wirklich er?"
+    },
+    {
+      "typ": "liste",
+      "dauer": 3,
+      "art": "nein",
+      "punkte": [
+        "Sofort zahlen.",
+        "Niemandem sagen.",
+        "Mail beantworten."
+      ],
+      "fazit": "…und das Geld ist weg."
+    },
+    {
+      "typ": "karten",
+      "dauer": 6,
+      "titel": "So geht's",
+      "titelAkzent": "mit klarer Regel:",
+      "karten": [
+        {
+          "frage": "Wie prüfen?",
+          "antwort": "Rückruf unter der bekannten Nummer."
+        },
+        {
+          "frage": "Wer gibt frei?",
+          "antwort": "Neue Konten nie allein freigeben."
+        },
+        {
+          "frage": "Was bringt's?",
+          "antwort": "Ihr Team handelt sicher statt unter Druck."
+        }
+      ]
+    },
+    {
+      "typ": "ende",
+      "dauer": 3
+    }
+  ]
+}

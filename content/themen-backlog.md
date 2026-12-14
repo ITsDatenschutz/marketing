@@ -19,7 +19,7 @@ Hier einfach Stichpunkte ergänzen – der Wochenlauf bedient sich daraus.
 - Passwort-Manager statt Zettel → Entwurf für 18.12.
 - Zwei-Faktor-Anmeldung: 5 Minuten, die Ärger sparen → Entwurf für 08.12.
 - Backup: Wann haben Sie zuletzt eine Wiederherstellung getestet? (BSI CON.3) → geplant 05.01.
-- Fake-Rechnung / „Chef“ will dringend Überweisung (CEO-Fraud) – Rückruf über bekannte Nummer
+- Fake-Rechnung / „Chef“ will dringend Überweisung (CEO-Fraud) – Rückruf über bekannte Nummer → Entwurf für 12.01.
 - „Microsoft-Support“ ruft an und will Fernwartung
 - QR-Code auf Brief oder Plakat führt zur Fake-Seite (Quishing)
 - Gefundener USB-Stick: nicht einstecken
@@ -51,6 +51,6 @@ Vorteil zeigen, nicht versprechen (CLAUDE.md Regel 3). Keine Zahlen ohne Quelle.
 - Löschkonzept in 3 Schritten (auch Backups) → nein-vs-ja (Leitfaden LfDI Sachsen-Anhalt) – datenschutzticker.de 02.11.2026
 - Polizei ruft an und will Gästedaten (Hotels) → kundenfrage (Art. 6 Abs. 1 lit. c, § 24 BDSG) – dr-datenschutz.de 17.09.2026
 - NIS-2: Bin ich betroffen? → aktuell (BSI-Betroffenheitscheck, § 28 BSIG) – datenschutzticker.de 05.11.2026
-- Einwilligung nachweisbar und leicht widerrufbar → nein-vs-ja (Art. 7 DSGVO, DSK-Kurzpapier 20) – datenschutzticker.de 28.10.2026
+- Einwilligung nachweisbar und leicht widerrufbar → nein-vs-ja (Art. 7 DSGVO, DSK-Kurzpapier 20) – datenschutzticker.de 28.10.2026 → Entwurf für 15.01.
 - Telefonakquise bei Firmen → nein-vs-ja (§ 7 UWG) – dr-datenschutz.de 03.11.2026
 - Erledigt: KI im Büro → 10.11. · Zugriffsrechte → 17.11. · Unverschlüsselte Mail → 24.11. · Löschkonzept → 04.12. · Ausweiskopie bei Auskunft → 11.12.

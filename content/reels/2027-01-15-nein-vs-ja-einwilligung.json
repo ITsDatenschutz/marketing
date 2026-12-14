@@ -1,0 +1,21 @@
+{
+  "titel": "Nein vs. Ja – Einwilligung nachweisbar und leicht widerrufbar",
+  "format": "nein-vs-ja",
+  "quellen": [
+    "Art. 7 Abs. 1 DSGVO: Beruht die Verarbeitung auf einer Einwilligung, muss der Verantwortliche nachweisen können, dass eingewilligt wurde",
+    "Art. 7 Abs. 3 DSGVO: Widerruf jederzeit möglich; Hinweis darauf vor Abgabe der Einwilligung; Widerruf muss so einfach wie die Erteilung sein",
+    "DSK-Kurzpapier Nr. 20 „Einwilligung nach der DS-GVO“ (datenschutzkonferenz-online.de)"
+  ],
+  "cover": {"kategorie": "Nein vs. Ja", "titel": "Zustimmung\nbelegt?", "akzent": "So geht's richtig."},
+  "szenen": [
+    { "typ": "hook", "dauer": 2.5, "frage": "Newsletter, Fotos & Co.:", "stempel": "„Die haben\ndoch mal\nzugestimmt.“", "nachsatz": "Wo steht das?" },
+    { "typ": "liste", "dauer": 3, "art": "nein", "punkte": ["Nur mündlich.", "Kein Datum.", "Abmelden schwer."], "fazit": "…und keiner kann's belegen." },
+    { "typ": "statement", "dauer": 1.5, "text": "Geht auch\nordentlich.", "farbe": "gruen" },
+    { "typ": "karten", "dauer": 6, "titel": "So geht's", "titelAkzent": "mit Nachweis:", "karten": [
+      { "frage": "Wie belegen?", "antwort": "Wer, wann, wofür: kurz festhalten." },
+      { "frage": "Wie widerrufen?", "antwort": "So einfach wie Zustimmen, z. B. ein Klick." },
+      { "frage": "Was bringt's?", "antwort": "Bei Rückfragen in Minuten belegt." }
+    ] },
+    { "typ": "ende", "dauer": 3 }
+  ]
+}
