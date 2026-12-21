@@ -23,7 +23,7 @@ Hier einfach Stichpunkte ergänzen – der Wochenlauf bedient sich daraus.
 - „Microsoft-Support“ ruft an und will Fernwartung
 - QR-Code auf Brief oder Plakat führt zur Fake-Seite (Quishing)
 - Gefundener USB-Stick: nicht einstecken
-- Updates automatisch statt „später erinnern“
+- Updates automatisch statt „später erinnern“ → Entwurf für 19.01.
 - Gäste-WLAN vom Firmennetz trennen
 - Bildschirm sperren beim Aufstehen (Windows + L)
 - Stimme am Telefon klingt echt? KI-Stimmklon und Rückfrage-Codewort
@@ -32,7 +32,7 @@ Hier einfach Stichpunkte ergänzen – der Wochenlauf bedient sich daraus.
 ## Datenschutz als Gewinn (Format `gewinn`, Vorgabe 01.12.2026)
 Vorteil zeigen, nicht versprechen (CLAUDE.md Regel 3). Keine Zahlen ohne Quelle.
 - Großkunde schickt Datenschutz-/IT-Fragebogen: Wer Ordnung hat, antwortet in einem Tag statt in drei Wochen → geplant 08.01. (ohne Zahlen)
-- Neues Tool früh mit dem DSB prüfen → geht schneller live, als wenn man hinterher umbaut
+- Neues Tool früh mit dem DSB prüfen → geht schneller live, als wenn man hinterher umbaut → Entwurf für 22.01.
 - Löschkonzept = weniger Datenmüll, man findet schneller, was man braucht
 - Verarbeitungsverzeichnis als Landkarte: Wer macht was mit welchen Daten, auch wenn jemand im Urlaub ist
 - Saubere Datenschutzhinweise schaffen Vertrauen bei Kunden, Patienten, Gästen und Mitgliedern

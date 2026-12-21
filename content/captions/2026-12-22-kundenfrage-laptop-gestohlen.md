@@ -36,3 +36,5 @@ Fragen? Link in der Bio. 💚
 | „Zugänge sperren“ | Praxisempfehlung, keine Rechtsaussage | – |
 
 Herkunft: Themen-Backlog, Abschnitt Kundenfragen („Was müssen wir tun, wenn ein Laptop gestohlen wird?“), keine Kundendaten. Inhaltliche Nähe zu Mythos #2 Datenpanne (20.11.), hier aber positiver Fokus auf Verschlüsselung. Stand Digital-Omnibus (72 h) vor Veröffentlichung prüfen.
+
+**Nachprüfung 2026-12-21:** DSGVO-Teil des Digital-Omnibus nicht verabschiedet (Ratsmandat 21.10.2026, Parlament noch ohne Position; captaincompliance.com, 18.12.2026). 72 Stunden gelten weiter.

@@ -1,0 +1,64 @@
+{
+  "titel": "Gewinn – Neues Tool: Datenschutz früh fragen, leichter starten",
+  "format": "gewinn",
+  "quellen": [
+    "Art. 38 Abs. 1 DSGVO (Datenschutzbeauftragter wird ordnungsgemäß und frühzeitig in alle Fragen zum Schutz personenbezogener Daten eingebunden)",
+    "Art. 25 Abs. 1 DSGVO (Datenschutz durch Technikgestaltung: schon bei der Festlegung der Mittel für die Verarbeitung)",
+    "Artikel-29-Datenschutzgruppe, Leitlinien in Bezug auf Datenschutzbeauftragte (WP 243), Abschnitt 3.1: frühestmögliche Einbindung erleichtert die Einhaltung der DSGVO"
+  ],
+  "cover": {
+    "kategorie": "Was bringt's?",
+    "titel": "Neues Tool\ngeplant?",
+    "akzent": "Früh fragen lohnt."
+  },
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.5,
+      "frage": "Neues Tool geplant?",
+      "stempel": "„Datenschutz\nbremst nur!“",
+      "nachsatz": "Nicht, wenn er früh dabei ist."
+    },
+    {
+      "typ": "liste",
+      "dauer": 3,
+      "art": "ja",
+      "punkte": [
+        "Weniger Umbau.",
+        "Klare Regeln.",
+        "Entspannter Start."
+      ],
+      "fazit": "Fragen vorher geklärt."
+    },
+    {
+      "typ": "karten",
+      "dauer": 6,
+      "titel": "So holen Sie",
+      "titelAkzent": "es raus:",
+      "karten": [
+        {
+          "frage": "Wann fragen?",
+          "antwort": "Vor dem Kauf, nicht danach."
+        },
+        {
+          "frage": "Was klären?",
+          "antwort": "Welche Daten, wo und für wen?"
+        },
+        {
+          "frage": "Wer hilft?",
+          "antwort": "Wir prüfen mit und suchen Wege."
+        }
+      ]
+    },
+    {
+      "typ": "statement",
+      "dauer": 1.5,
+      "text": "Früh fragen,\nleichter starten.",
+      "farbe": "lime"
+    },
+    {
+      "typ": "ende",
+      "dauer": 3
+    }
+  ]
+}

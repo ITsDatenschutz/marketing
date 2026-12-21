@@ -1,0 +1,59 @@
+{
+  "titel": "IT-Sicherheit – Updates: automatisch statt „später erinnern“",
+  "format": "it-sicherheit",
+  "quellen": [
+    "BSI, Broschüre „Cyber-Sicherheit für KMU – Die TOP 14 Fragen“, Frage 4, S. 13: automatische Update-Funktionen aktivieren; Aufgabe im Unternehmen eindeutig zuweisen oder im Vertrag mit dem IT-Dienstleister regeln; nicht mehr aktualisierbare Hard-/Software entsorgen oder deinstallieren",
+    "BSI, Die Lage der IT-Sicherheit in Deutschland 2026, S. 15 und 17: im Schnitt 160 neue Schwachstellen pro Tag; Installation von Sicherheitsupdates automatisieren (Zahl nur in der LinkedIn-Caption)",
+    "BayLDA, „Patch Management im Alltag – Checkliste nach Art. 32 DS-GVO“, Stand 22.07.2020 (Zuständigkeiten, Auto-Updates)",
+    "Keine Rechtsaussage im Reel"
+  ],
+  "cover": {
+    "kategorie": "IT-Sicherheit",
+    "titel": "Update?\nSpäter …",
+    "akzent": "Besser automatisch."
+  },
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.5,
+      "frage": "Das Update-Fenster:",
+      "stempel": "„Später\nerinnern.“",
+      "nachsatz": "Zum wievielten Mal?"
+    },
+    {
+      "typ": "liste",
+      "dauer": 3,
+      "art": "nein",
+      "punkte": [
+        "Immer wegklicken.",
+        "Keiner zuständig.",
+        "Uralte Programme."
+      ],
+      "fazit": "…und die Lücke bleibt offen."
+    },
+    {
+      "typ": "karten",
+      "dauer": 6,
+      "titel": "So geht's",
+      "titelAkzent": "fast von allein:",
+      "karten": [
+        {
+          "frage": "Was einstellen?",
+          "antwort": "Automatische Updates einschalten."
+        },
+        {
+          "frage": "Wer kümmert sich?",
+          "antwort": "Eine feste Person oder Ihr IT‑Dienstleister."
+        },
+        {
+          "frage": "Was bringt's?",
+          "antwort": "Weniger offene Lücken, weniger Klickerei."
+        }
+      ]
+    },
+    {
+      "typ": "ende",
+      "dauer": 3
+    }
+  ]
+}
