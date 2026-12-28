@@ -9,6 +9,7 @@ Hier einfach Stichpunkte ergänzen – der Wochenlauf bedient sich daraus.
 - Was müssen wir tun, wenn ein Laptop gestohlen wird? → Entwurf für 22.12.
 
 ## Mythen
+- „Der DSB regelt das schon.“ (Verantwortung bleibt bei der Leitung, Art. 24/39) → Entwurf für 29.01.
 - „Für WhatsApp im Betrieb reicht die Einwilligung im Gruppenchat.“ → Entwurf für 25.12.
 - „Datenschutz gilt nicht für Vereine.“ → Entwurf für 01.12.
 - „Bei einer Datenpanne haben wir eine Woche Zeit.“ (Fakt: 72 Stunden, Art. 33 DSGVO) → Entwurf für 20.11.
@@ -20,7 +21,7 @@ Hier einfach Stichpunkte ergänzen – der Wochenlauf bedient sich daraus.
 - Zwei-Faktor-Anmeldung: 5 Minuten, die Ärger sparen → Entwurf für 08.12.
 - Backup: Wann haben Sie zuletzt eine Wiederherstellung getestet? (BSI CON.3) → geplant 05.01.
 - Fake-Rechnung / „Chef“ will dringend Überweisung (CEO-Fraud) – Rückruf über bekannte Nummer → Entwurf für 12.01.
-- „Microsoft-Support“ ruft an und will Fernwartung
+- „Microsoft-Support“ ruft an und will Fernwartung → Entwurf für 26.01.
 - QR-Code auf Brief oder Plakat führt zur Fake-Seite (Quishing)
 - Gefundener USB-Stick: nicht einstecken
 - Updates automatisch statt „später erinnern“ → Entwurf für 19.01.

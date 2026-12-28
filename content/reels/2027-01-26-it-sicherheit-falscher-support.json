@@ -1,0 +1,57 @@
+{
+  "titel": "IT-Sicherheit – Falscher Microsoft-Support ruft an",
+  "format": "it-sicherheit",
+  "quellen": [
+    "Verbraucherzentrale, „Warnung: Abzocke durch angeblichen Microsoft-Support“, Stand 16.11.2026: Microsoft führt nach eigenen Angaben keine unaufgeforderten Telefonanrufe durch, um Geräte zu reparieren; Gespräch sofort beenden; keine Fremdsoftware installieren, keine Fernwartung gewähren; nach gewährtem Fernzugriff PC vom Internet trennen, Programme entfernen und Gerät prüfen lassen, alle Passwörter ändern, Polizei informieren",
+    "Keine Rechtsaussage im Reel"
+  ],
+  "cover": {
+    "kategorie": "IT-Sicherheit",
+    "titel": "„Hier ist\nMicrosoft …“",
+    "akzent": "Einfach auflegen."
+  },
+  "szenen": [
+    {
+      "typ": "hook",
+      "dauer": 2.5,
+      "frage": "Anruf vom „Support“:",
+      "stempel": "„Ihr PC hat\nein Virus!“",
+      "nachsatz": "Ruft Microsoft wirklich an?"
+    },
+    {
+      "typ": "liste",
+      "dauer": 3,
+      "art": "nein",
+      "punkte": [
+        "Fernzugriff erlauben.",
+        "Programm installieren.",
+        "Passwort nennen."
+      ],
+      "fazit": "…und der Täter sitzt am PC."
+    },
+    {
+      "typ": "karten",
+      "dauer": 6,
+      "titel": "So geht's",
+      "titelAkzent": "mit klarer Regel:",
+      "karten": [
+        {
+          "frage": "Was tun?",
+          "antwort": "Auflegen. Microsoft ruft nicht ungefragt an."
+        },
+        {
+          "frage": "Schon passiert?",
+          "antwort": "PC vom Netz, Passwörter ändern, IT holen."
+        },
+        {
+          "frage": "Was bringt's?",
+          "antwort": "Ihr Team weiß sofort, was zu tun ist."
+        }
+      ]
+    },
+    {
+      "typ": "ende",
+      "dauer": 3
+    }
+  ]
+}

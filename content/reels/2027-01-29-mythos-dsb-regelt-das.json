@@ -1,0 +1,22 @@
+{
+  "titel": "Mythos #6 – „Der Datenschutzbeauftragte regelt das schon.“",
+  "format": "mythos",
+  "quellen": [
+    "Art. 24 Abs. 1 DSGVO (der Verantwortliche setzt die Maßnahmen um und muss die Einhaltung nachweisen können)",
+    "Art. 5 Abs. 2 DSGVO (Rechenschaftspflicht des Verantwortlichen)",
+    "Art. 39 Abs. 1 DSGVO (Aufgaben des DSB: unterrichten, beraten, überwachen)",
+    "HBDI Hessen, Broschüre „Der behördliche und betriebliche Datenschutzbeauftragte“ (2022), S. 18–19: Einhaltung des Datenschutzes ist Pflicht des Verantwortlichen, nicht des DSB; der DSB ist grundsätzlich nicht persönlich verantwortlich, wenn ein Verstoß festgestellt wird"
+  ],
+  "cover": {"kategorie": "Mythos #6", "titel": "„Der DSB\nregelt das\nschon.“", "akzent": "Wer ist zuständig?"},
+  "szenen": [
+    { "typ": "hook", "dauer": 2.5, "frage": "Datenschutz-Mythos Nr. 6:", "stempel": "„Der DSB\nregelt das\nschon.“", "nachsatz": "Und Sie sind raus?" },
+    { "typ": "statement", "dauer": 1.5, "text": "Leider\nfalsch.", "farbe": "rot" },
+    { "typ": "karten", "dauer": 6, "titel": "Was wirklich gilt:", "karten": [
+      { "frage": "Wer ist zuständig?", "antwort": "Die Leitung. Sie bleibt verantwortlich." },
+      { "frage": "Und der DSB?", "antwort": "Er berät, prüft und warnt früh." },
+      { "frage": "Was bringt's?", "antwort": "Sie entscheiden schneller – mit Rückhalt." }
+    ] },
+    { "typ": "statement", "dauer": 1.5, "text": "Sie entscheiden.\nWir beraten.", "farbe": "gruen" },
+    { "typ": "ende", "dauer": 3 }
+  ]
+}
